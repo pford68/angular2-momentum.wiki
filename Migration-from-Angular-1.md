@@ -1,0 +1,2 @@
+## Why to use Angular 2?
+Angular 2 is simpler than Angular 1 and its fewer concepts make it easier to understand.  You can update the large data sets with minimal memory overhead.  It will speed up the initial load through server side rendering. (https://www.tutorialspoint.com/angular2/angular2_overview.htm)
