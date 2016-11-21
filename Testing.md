@@ -1,1 +1,3 @@
-TBD
+## Notes
+* It is difficult to unit test a component when there is a call to bootstrapModule in the same file. As soon as we load the component file to test the component, the bootstrapModule function tries to load the application in the browser. It throws an error because we're not expecting to run the entire application, just test the component.
+  * Relocating the bootstrapModule function to main.js eliminates this spurious error and leaves us with a clean component module file.
