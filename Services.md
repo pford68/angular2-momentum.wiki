@@ -9,3 +9,6 @@ Services are JavaScript functions that are responsible for doing a specific task
 ## References
 * https://www.tutorialspoint.com/angular2/angular2_architecture.htm
 
+## Related
+* [Providers](providers)
+
