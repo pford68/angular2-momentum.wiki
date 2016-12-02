@@ -9,6 +9,33 @@ export class AppComponent { }
 The export statement specifies that it is a module and its AppComponent class is defined as public and can be accessible to other modules of the application.
 
 
+## ngModule
+NgModule is a decorator function that takes a single metadata object whose properties describe the module. The most important properties are:
+
+* declarations - the view classes that belong to this module. Angular has three kinds of view classes: components, directives, and pipes.
+* exports - the subset of declarations that should be visible and usable in the component templates of other modules.
+* imports - other modules whose exported classes are needed by component templates declared in this module.
+* providers - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
+* bootstrap - the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
+
+A Simple Root Module
+```typescript
+import { NgModule }      from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+@NgModule({
+  imports:      [ BrowserModule ],
+  providers:    [ Logger ],
+  declarations: [ AppComponent ],
+  exports:      [ AppComponent ],
+  bootstrap:    [ AppComponent ]
+})
+export class AppModule { }
+
+```
+
+
+
+
 ## Example:  Main Application Module with Dependencies
 
 Here's our AppModule where we register a Logger, a UserService, and an APP_CONFIG provider.
