@@ -9,6 +9,43 @@ export class AppComponent { }
 The export statement specifies that it is a module and its AppComponent class is defined as public and can be accessible to other modules of the application.
 
 
+## Example:  Main Application Module with Dependencies
+
+```javascript
+@NgModule({
+  imports: [
+    BrowserModule
+  ],
+  declarations: [
+    AppComponent,
+    CarComponent,
+    HeroesComponent,
+    HeroListComponent,
+    InjectorComponent,
+    TestComponent,
+    ProvidersComponent,
+    Provider1Component,
+    Provider3Component,
+    Provider4Component,
+    Provider5Component,
+    Provider6aComponent,
+    Provider6bComponent,
+    Provider7Component,
+    Provider8Component,
+    Provider9Component,
+    Provider10Component,
+  ],
+  providers: [
+    UserService,
+    { provide: APP_CONFIG, useValue: HERO_DI_CONFIG }
+  ],
+  bootstrap: [ AppComponent ]
+})
+export class AppModule { }
+```
+
+
 ## References
 * https://www.tutorialspoint.com/angular2/angular2_architecture.htm
+* https://angular.io/docs/ts/latest/guide/dependency-injection.html
 
