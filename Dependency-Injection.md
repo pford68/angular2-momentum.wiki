@@ -1,3 +1,10 @@
+Dependency injection is wired into the Angular framework and used everywhere.
+* The injector is the main mechanism.
+* An injector maintains a container of service instances that it created.
+* An injector can create a new service instance from a provider.
+* A provider is a recipe for creating a service.
+* Register providers with injectors.
+
 ## Why Dependency Injection
 
 Take the example below:
