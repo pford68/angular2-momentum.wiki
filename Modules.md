@@ -11,6 +11,8 @@ The export statement specifies that it is a module and its AppComponent class is
 
 ## Example:  Main Application Module with Dependencies
 
+Here's our AppModule where we register a Logger, a UserService, and an APP_CONFIG provider.
+
 ```javascript
 @NgModule({
   imports: [
