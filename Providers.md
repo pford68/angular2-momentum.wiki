@@ -12,5 +12,8 @@ providers: [
 ],
 ```
 
+Registering at a component level means you get a new instance of the service with each new instance of that component.
+
+
 ## Related
 * [Services](services)
