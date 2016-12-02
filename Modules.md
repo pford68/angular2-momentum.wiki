@@ -2,10 +2,12 @@ The module component is characterized by a block of code which can be used to pe
 
 Some of the applications will have a component class name as AppComponent and you can find it in a file called app.component.ts. Use the `export` statement to export component class from module as shown below:
 
-```javscript
+```javascript
 export class AppComponent { }
-The export statement specifies that it is a module and its AppComponent class is defined as public and can be accessible to other modules of the application.
 ```
+
+The export statement specifies that it is a module and its AppComponent class is defined as public and can be accessible to other modules of the application.
+
 
 ## References
 * https://www.tutorialspoint.com/angular2/angular2_architecture.htm
