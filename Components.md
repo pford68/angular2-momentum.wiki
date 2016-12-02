@@ -2,6 +2,14 @@ A component is a controller class with a template which mainly deals with a view
 
 To register component, we use @Component annotation and can be used to break up the application into smaller parts. There will be only one component per DOM element.
 
+```javascript
+@Component({
+   selector : 'mylist',
+   template : '<h2>Name is Harry</h2>'
+   directives : [MyComponentDetails]
+})
+export class ListComponent{...}
+```
 
 ## References
 * https://www.tutorialspoint.com/angular2/angular2_architecture.htm
