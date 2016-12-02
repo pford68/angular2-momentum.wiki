@@ -2,7 +2,7 @@ The module component is characterized by a block of code which can be used to pe
 
 Some of the applications will have a component class name as AppComponent and you can find it in a file called app.component.ts. Use the `export` statement to export component class from module as shown below:
 
-```javascript
+```typescript
 export class AppComponent { }
 ```
 
