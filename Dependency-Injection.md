@@ -49,3 +49,5 @@ constructor(public engine: Engine, public tires: Tires) { }
 
 ```
 
+## References
+* https://angular.io/docs/ts/latest/guide/architecture.html
