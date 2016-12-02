@@ -11,5 +11,11 @@ To register component, we use @Component annotation and can be used to break up 
 export class ListComponent{...}
 ```
 
+## Architecture
+Component classes should be lean. They don't fetch data from the server, validate user input, or log directly to the console. They delegate such tasks to services.
+
+
+
 ## References
 * https://www.tutorialspoint.com/angular2/angular2_architecture.htm
+* https://angular.io/docs/ts/latest/guide/architecture.html
