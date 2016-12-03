@@ -5,6 +5,17 @@ Dependency injection is wired into the Angular framework and used everywhere.
 * A provider is a recipe for creating a service.
 * Register providers with injectors.
 
+## DI in Controllers
+In Angular 2, you pass in dependencies as arguments to the component class constructor. 
+
+```typescript
+constructor(movieService: MovieService) {
+}
+```
+
+This example injects a MovieService. The first parameter's TypeScript type tells Angular what to inject, even after minification.
+
+
 ## Why Dependency Injection
 
 Take the example below:
@@ -51,3 +62,4 @@ constructor(public engine: Engine, public tires: Tires) { }
 
 ## References
 * https://angular.io/docs/ts/latest/guide/architecture.html
+* https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
