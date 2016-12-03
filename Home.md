@@ -12,7 +12,31 @@ We need two things to launch the application:
 1. Angular's ``platformBrowserDynamic().bootstrapModule`` function
 1. An application root module.
 
-Angular 2 doesn't have a bootstrap directive. To launch the app in code, explicitly bootstrap the application's root module (AppModule) in main.ts and the application's root component (AppComponent) in app.module.ts.
+Angular 2 doesn't have a bootstrap directive. To launch the app in code, explicitly bootstrap the application's root module. 
+
+```typescript
+// Bootstrap file
+import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { AppModule } from './app.module';
+
+platformBrowserDynamic().bootstrapModule(AppModule);
+```
+
+```typescript
+// Root module
+import { NgModule }      from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+
+import { AppComponent }  from './app.component';
+
+@NgModule({
+  imports: [ BrowserModule ],
+  declarations: [ AppComponent ],
+  bootstrap: [ AppComponent ]
+})
+export class AppModule { }
+```
+
 
 ## Migration from Angular 1.x
 ### Why use Angular 2?
