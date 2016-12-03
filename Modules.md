@@ -73,7 +73,7 @@ Here's our AppModule where we register a Logger, a UserService, and an APP_CONFI
 export class AppModule { }
 ```
 
-## Migration from Angular 1/x
+## Migration from Angular 1.x
 In both Angular 1 and Angular 2, Angular modules help you organize your application into cohesive blocks of functionality.
 * In Angular 1, you write the code that provides the model and the methods for the view in a controller. 
 * In Angular 2, you build a component.
