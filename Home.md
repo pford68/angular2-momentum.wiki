@@ -12,6 +12,8 @@ We need two things to launch the application:
 1. Angular's ``platformBrowserDynamic().bootstrapModule`` function
 1. An application root module.
 
+Angular 2 doesn't have a bootstrap directive. To launch the app in code, explicitly bootstrap the application's root module (AppModule) in main.ts and the application's root component (AppComponent) in app.module.ts.
+
 ## Migration from Angular 1.x
 ### Why use Angular 2?
 Angular 2 is simpler than Angular 1 and its fewer concepts make it easier to understand.  You can update the large data sets with minimal memory overhead.  It will speed up the initial load through server side rendering. 
