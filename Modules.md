@@ -73,8 +73,35 @@ Here's our AppModule where we register a Logger, a UserService, and an APP_CONFI
 export class AppModule { }
 ```
 
+## Migration from Angular 1/x
+In both Angular 1 and Angular 2, Angular modules help you organize your application into cohesive blocks of functionality.
+* In Angular 1, you write the code that provides the model and the methods for the view in a controller. 
+* In Angular 2, you build a component.
+
+Angular 1.x module
+```javascript
+angular.module("movieHunter", ["ngRoute"]);
+```
+
+Angular 2.x module
+```typescript
+import { NgModule }      from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+
+import { AppComponent }  from './app.component';
+
+@NgModule({
+  imports: [ BrowserModule ],
+  declarations: [ AppComponent ],
+  bootstrap: [ AppComponent ]
+})
+export class AppModule { }
+```
+
+
 
 ## References
 * https://www.tutorialspoint.com/angular2/angular2_architecture.htm
 * https://angular.io/docs/ts/latest/guide/dependency-injection.html
+* https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
 
