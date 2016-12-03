@@ -1,14 +1,12 @@
 In Angular 2, you no longer create a controller function.  Instead you create a component class.
 
-## Angular 1.x Controller
-
+Angular 1.x Controller:
 ```javascript
 function MovieListCtrl(movieService) {
 }
 ```
 
-## Angular 2.x Component
-
+Angular 2.x Component:
 ```typescript
 export class MovieListComponent {
 }
