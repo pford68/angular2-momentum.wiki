@@ -1,5 +1,5 @@
 ## Contents
-* [ngModule](ngmodule)
+* [ngModule](#ngmodule)
 
 The module component is characterized by a block of code which can be used to perform a single task. You can export the value of something from the code such as a class. The Angular apps are called as modules and build your application using many modules. The basic building block of Angular 2 is a component class which can be exported from a module.
 
