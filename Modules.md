@@ -17,10 +17,12 @@ The export statement specifies that it is a module and its AppComponent class is
 NgModule is a decorator function that takes a single metadata object whose properties describe the module. The most important properties are:
 
 * declarations - the view classes that belong to this module. Angular has three kinds of view classes: components, directives, and pipes.
-* exports - the subset of declarations that should be visible and usable in the component templates of other modules.
-* imports - other modules whose exported classes are needed by component templates declared in this module.
-* providers - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
-* bootstrap - the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
+* _exports_ - the subset of declarations that should be visible and usable in the component templates of other modules.
+* _imports_ - other modules whose exported classes are needed by component templates declared in this module.
+   * This appears to be like the dependencies parameter in `angular.module()`:  once you list another module here, it is available throughout the application.  
+   * Apparently you have to add a module to the root module's `imports` in order for the same instances of that module's components and services to be available throughout the entire application.[1]()
+* _providers_ - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
+* _bootstrap_ - the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
 
 A Simple Root Module
 ```typescript
