@@ -19,7 +19,7 @@ NgModule is a decorator function that takes a single metadata object whose prope
 * declarations - the view classes that belong to this module. Angular has three kinds of view classes: components, directives, and pipes.
 * _exports_ - the subset of declarations that should be visible and usable in the component templates of other modules.
 * _imports_ - other modules whose exported classes are needed by component templates declared in this module.
-   * This appears to be like the dependencies parameter in `angular.module()`:  once you list another module here, it is available throughout the application.  
+   * This appears to be like the dependencies parameter in `angular.module()`:  once you list another module here, it is available throughout the application.[1](#imports)
 * _providers_ - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
    * This serves the same purpose as `module.service()` or `module.factory()` in Angular 1.x:  you declare the services that are part of the module, and when another module adds this module as a dependency, all of the latter's services are available to be injected elsewhere.
 * _bootstrap_ - the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
@@ -111,3 +111,8 @@ export class AppModule { }
 * https://angular.io/docs/ts/latest/guide/dependency-injection.html
 * https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
 
+
+## Notes
+1. <a name="imports"></a>https://angular.io/docs/ts/latest/guide/ngmodule.html#!#imports
+
+   > Importing BrowserModule made all of its public components, directives and pipes visible to the component templates in AppModule. They are ready to use without further ado.
