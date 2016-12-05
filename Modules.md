@@ -20,8 +20,8 @@ NgModule is a decorator function that takes a single metadata object whose prope
 * _exports_ - the subset of declarations that should be visible and usable in the component templates of other modules.
 * _imports_ - other modules whose exported classes are needed by component templates declared in this module.
    * This appears to be like the dependencies parameter in `angular.module()`:  once you list another module here, it is available throughout the application.  
-   * Apparently you have to add a module to the root module's `imports` in order for the same instances of that module's components and services to be available throughout the entire application.[1]()
 * _providers_ - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
+   * This serves the same purpose as `module.service()` or `module.factory()` in Angular 1.x:  you declare the services that are part of the module, and when another module adds this module as a dependency, all of the latter's services are available to be injected elsewhere.
 * _bootstrap_ - the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
 
 A Simple Root Module
