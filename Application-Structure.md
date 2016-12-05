@@ -1,6 +1,7 @@
 ## Notes
 * A main application module (representing the entire application) imports other modules that are part of the application.
    * It declares a particular component (the main application component) to be the "bootstrap" component:
+
      ```javascript
      @NgModule({
        imports: [BrowserModule, FormsModule],
