@@ -3,6 +3,7 @@ These are like annotations in Java, and exactly like Decorators from Python.
 * They are also potentially part of a future version of ECMAScript, though not 2016.[1](#decorators-es)
 
 ## Angular Decorators
+These include:
 * `@NgModule`
 * `@Component`
 * `@input`
