@@ -4,9 +4,9 @@ These are like annotations in Java, and exactly like Decorators from Python.
 
 ## Angular Decorators
 These include:
-* `@NgModule`
-* `@Component`
-* `@input`
+* `@NgModule()`
+* `@Component()`
+* `@input()`
 * `@Injectable()`
    * Lets Angular 2 know that a class can be used with the dependency injector.[2](#injectable)
    * Not strictly required if the class has other Angular 2 decorators on it or does not have any dependencies.
