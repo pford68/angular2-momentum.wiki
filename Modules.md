@@ -17,6 +17,8 @@ The export statement specifies that it is a module and its AppComponent class is
 NgModule is a decorator function that takes a single metadata object whose properties describe the module. The most important properties are:
 
 * declarations - the view classes that belong to this module. Angular has three kinds of view classes: components, directives, and pipes.
+   * This is equivalent to `module.controller()`, `module.directive()`, and `module.filter()` in Angular 1.x, respectively.
+   * Note that one difference is that, say, the directives and filters (pipes) declared here, as not necessarily available to templates from other modules.  Only those declared in the `exports` property below are available to other module's templates.
 * _exports_ - the subset of declarations that should be visible and usable in the component templates of other modules.
 * _imports_ - other modules whose exported classes are needed by component templates declared in this module.
    * This appears to be like the dependencies parameter in `angular.module()`:  once you list another module here, it is available throughout the application.[1](#imports)
