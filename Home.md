@@ -37,6 +37,10 @@ import { AppComponent }  from './app.component';
 export class AppModule { }
 ```
 
+### The root module
+* The root module would potentially import many other modules, like the application modules that we would create in Angular 1.x.
+* It would potentially contain its own component(s), services, directives, filters (pipes) and templates.
+* It would contain a `bootstrap` property in its `@NgModule` decoration, naming the component that bootstraps the application, like the `ng-app` value of Angular 1.x (that was a module name).
 
 ## Migration from Angular 1.x
 ### Why use Angular 2?
