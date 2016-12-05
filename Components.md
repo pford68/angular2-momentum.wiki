@@ -2,7 +2,7 @@ A component controls a patch of screen called a view.  You define a component's 
 
 A component **is** a controller class, with a template which mainly deals with a view of the application and logic on the page. It can be used throughout an application. The component knows how to render itself and configure dependency injection. You can associate CSS styles using component inline styles, style urls and template inline styles to a component.  The class interacts with the view through an API of properties and methods.
 
-To register component, we use @Component annotation and can be used to break up the application into smaller parts. There will be only one component per DOM element.
+To register component, we use `@Component` annotation and can be used to break up the application into smaller parts. There will be only one component per DOM element.
 
 ```javascript
 @Component({
