@@ -4,7 +4,19 @@ Then you launch the app by bootstrapping the root module. Angular takes over, pr
 
 
 ## Installation
-TBD
+1. Install the `angular-cli` NPM module globally.
+   ```bash
+   npm install -g @angular/cli
+   ```
+1. Use angular-cli to create a new project.
+   ```bash
+   ng new my-app
+   ```
+1. To serve the new skeletal application:
+   ```bash
+   cd my-app
+   ng serve --open
+   ```
 
 ## Quick Start
 We need two things to launch the application:
