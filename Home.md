@@ -69,3 +69,4 @@ Angular 2 is simpler than Angular 1 and its fewer concepts make it easier to und
 * https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
 * https://www.tutorialspoint.com/angular2/angular2_overview.htm
 * https://angular.io/docs/ts/latest/guide/architecture.html
+* https://angular.io/guide/quickstart
